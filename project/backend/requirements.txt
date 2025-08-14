@@ -1,0 +1,6 @@
+flask
+pdfplumber
+transformers
+sentence_transformers
+faiss-cpu
+torch
